@@ -5,16 +5,33 @@
     body {
       background-color: #62527d;
     }
-    h3 {
-      color: #27382e;
-      font-family: georgia;
-    }
+
    h1 {
       color: #27382e;
       font-family: georgia;
     }
+    h2 {
+      color: #27382e;
+      font-family: georgia;
+    }
+    h3 {
+      color: #27382e;
+      font-family: georgia;
+    }
+    h4 {
+      color: #27382e;
+      font-family: georgia;
+    }
+    h5 {
+      color: #27382e;
+      font-family: georgia;
+    }
+    h6 {
+      color: #27382e;
+      font-family: georgia;
+    }
     p {
-      color: black;
+      color: #2a223b;
       font-family: garamond;
     }
     a {
@@ -42,6 +59,6 @@
 
     .card {
       background-color: #849184;
-      padding: 20px;
-      margin: 20px 10px 20px 10px;
+      padding: 20px 10px 10px 10px;
+      margin: 20px 10px 10px 10px;
     }
