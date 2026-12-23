@@ -1,0 +1,34 @@
+
+    .header {
+      padding: 30px;
+      font-size: 40px;
+      text-align: center;
+      background: white;
+    }
+
+    body {
+      background-color: #62527d;
+    }
+    h3 {
+      color: #27382e;
+      font-family: georgia;
+    }
+   h1 {
+      color: #27382e;
+      font-family: georgia;
+    }
+    p {
+      color: black;
+      font-family: garamond;
+    }
+
+    .leftcolumn {
+      float: left;
+      width: 80%;
+    }
+
+   .rightcolumn {
+    float: right;
+    width: 20%;
+    padding-left: 20px;
+   }
