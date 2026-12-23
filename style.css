@@ -28,7 +28,13 @@
     }
 
    .rightcolumn {
-    float: right;
-    width: 20%;
-    padding-left: 20px;
+        float: right;
+        width: 20%;
+        padding-left: 20px;
    }
+
+    .card {
+      background-color: #849184;
+      padding: 20px;
+      margin-top: 20px;
+    }
