@@ -15,7 +15,10 @@
       color: black;
       font-family: garamond;
     }
-
+    a {
+      color: #2a223b;
+      font-family: garamond;
+    }
     
     .header {
       padding: 50px;
